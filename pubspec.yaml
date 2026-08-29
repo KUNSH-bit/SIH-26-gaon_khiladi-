@@ -1,0 +1,20 @@
+name: rescuenet_ai
+publish_to: 'none'
+description: Offline-first RescueNet AI prototype for SIH 2026.
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.5
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  fl_chart: ^0.66.0
+
+  cupertino_icons: ^1.0.8
+
+flutter:
+  uses-material-design: true
